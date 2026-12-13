@@ -1,0 +1,6 @@
+PROMPT.md
+downloads/
+drafts/
+lean/.lake/
+__pycache__/
+*.pyc
